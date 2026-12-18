@@ -5,7 +5,7 @@ export const profile = {
   role: 'Senior Odoo Developer',
   firstName: 'Kidist',
   intro: 'I build Odoo ERP systems and web applications that make daily business work simpler, from the first requirement to deployment.',
-  email: 'kidittadesse11@gmail.com',
+  email: 'kidisttadesse11@gmail.com',
   phone: '+251 954 945 066',
   location: 'Addis Ababa, Ethiopia',
   telegram: 'https://t.me/Kidist_Tadesse',
